@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/meetcodz/meetcodz/main/assets/header.svg" width="100%" alt="Meet Modi" />
+<img src="https://raw.githubusercontent.com/meetcodz/meetcodz/main/assets/header.svg?v=2" width="100%" alt="Meet Modi" />
 
 <br/>
 
@@ -75,10 +75,10 @@
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.shion.dev/api?username=meetcodz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7AA2F7" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=meetcodz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7AA2F7" alt="GitHub Stats" />
 <img height="175" src="https://streak-stats.demolab.com/?user=meetcodz&theme=tokyonight&hide_border=true&background=0D1117&ring=7AA2F7&fire=FF9E64&currStreakLabel=7AA2F7" alt="GitHub Streak" />
 <br/>
-<img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=meetcodz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5" alt="Top Languages" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meetcodz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5" alt="Top Languages" />
 
 </div>
 
@@ -91,5 +91,11 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetcodz/meetcodz/main/dist/pet-light.svg">
   <img alt="YourTomo Companion" src="https://raw.githubusercontent.com/meetcodz/meetcodz/main/dist/pet.svg" width="100%">
 </picture>
+
+<br/><br/>
+
+<a href="https://github.com/egorthinks/git-bonsai">
+  <img src="https://raw.githubusercontent.com/meetcodz/meetcodz/main/output/bonsai-growth.gif" width="320" alt="Git Bonsai" />
+</a>
 
 </div>
