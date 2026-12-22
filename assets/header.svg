@@ -144,8 +144,8 @@
 
     .k6 { animation: k6 24s linear infinite }
     @keyframes k6 {
-      0%, 78.33%     { width: 0; animation-timing-function: steps(35, end) }
-      84.17%, 98.5%  { width: 294px }
+      0%, 78.33%     { width: 0; animation-timing-function: steps(37, end) }
+      84.17%, 98.5%  { width: 311px }
       99.5%, 100%    { width: 0 }
     }
 
@@ -174,8 +174,8 @@
       57.5%      { transform: translate(302px, 0);     animation-timing-function: steps(1, end) }
       64.17%     { transform: translate(0, 76px);      animation-timing-function: steps(34, end) }
       70.83%     { transform: translate(286px, 76px);  animation-timing-function: steps(1, end) }
-      77.5%      { transform: translate(0, 132px);     animation-timing-function: steps(35, end) }
-      84.17%     { transform: translate(294px, 132px); animation-timing-function: steps(1, end) }
+      77.5%      { transform: translate(0, 132px);     animation-timing-function: steps(37, end) }
+      84.17%     { transform: translate(311px, 132px); animation-timing-function: steps(1, end) }
       90.83%     { transform: translate(0, 188px);     animation-timing-function: steps(1, end) }
       98.5%      { transform: translate(0, 188px); }
       99.5%, 100%{ transform: translate(0, 0); }
@@ -234,8 +234,8 @@
   <text class="name" x="32" y="130">Meet Modi</text>
   <g clip-path="url(#nameclip)"><g class="shine"><rect x="0" y="88" width="240" height="56" fill="url(#shineGrad)"/></g></g>
   <g>
-    <text class="sub sub1" x="34" y="156">b.tech mathematics &amp; computing @ iiitm gwalior · ml · specialist @ codeforces</text>
-    <text class="sub sub2" x="34" y="156">cloud-native · kubeflow contributor · distributed systems</text>
+    <text class="sub sub1" x="34" y="156">b.tech mathematics &amp; computing @ abv-iiitm gwalior · systems, ml &amp; cloud-native</text>
+    <text class="sub sub2" x="34" y="156">kubeflow contributor (pipelines · trainer · mcp-server) · go &amp; python</text>
   </g>
 
   <line class="rule" x1="32" y1="178" x2="868" y2="178"/>
@@ -257,11 +257,11 @@
       <text class="out" x="56" y="250" textLength="530" lengthAdjust="spacingAndGlyphs"><tspan class="ok">rank</tspan>  Specialist @ Codeforces (1400 rating) · 500+ DSA problems solved</text>
     </g>
 
-    <!-- Command 2: Flagship ML Project - Vakya AI -->
+    <!-- Command 2: Flagship Project - Maestro -->
     <text class="pr p2" x="34" y="284">$</text>
-    <g clip-path="url(#c2)"><text class="cmd" x="56" y="284" textLength="218" lengthAdjust="spacingAndGlyphs">python -m vakya_ai --serve</text></g>
+    <g clip-path="url(#c2)"><text class="cmd" x="56" y="284" textLength="218" lengthAdjust="spacingAndGlyphs">go run ./maestro --local-llm</text></g>
     <g class="o2">
-      <text class="out" x="56" y="306" textLength="558" lengthAdjust="spacingAndGlyphs"><tspan class="acc">ready</tspan> voice-code IDE · faster-whisper + SentenceTransformers + Gemini</text>
+      <text class="out" x="56" y="306" textLength="580" lengthAdjust="spacingAndGlyphs"><tspan class="acc">ready</tspan> Maestro · Go orchestration + Chrome MV3 local-first AI browser agent</text>
     </g>
 
     <!-- Command 3: Contest Winner - DEVKRITI -->
@@ -288,21 +288,22 @@
     <text class="pr p5" x="34" y="208">$</text>
     <g clip-path="url(#c4)"><text class="cmd" x="56" y="208" textLength="302" lengthAdjust="spacingAndGlyphs">gh pr list --repo kubeflow/pipelines</text></g>
     <g class="o4">
-      <text class="out" x="56" y="230" textLength="510" lengthAdjust="spacingAndGlyphs"><tspan class="ok">ok</tspan>    3 PRs merged · backend tracing · pagination fix · stream sync</text>
+      <text class="out" x="56" y="230" textLength="585" lengthAdjust="spacingAndGlyphs"><tspan class="ok">merged</tspan> 8 PRs · authz query perf · context propagation · SQL &amp; log fixes</text>
+      <text class="out" x="56" y="250" textLength="580" lengthAdjust="spacingAndGlyphs"><tspan class="acc">review</tspan> #16361 (approved) · #16527 · #16529 · reconciliation, authz &amp; UI</text>
     </g>
 
     <!-- Command 5: Kubeflow Trainer -->
     <text class="pr p6" x="34" y="284">$</text>
     <g clip-path="url(#c5)"><text class="cmd" x="56" y="284" textLength="286" lengthAdjust="spacingAndGlyphs">gh pr list --repo kubeflow/trainer</text></g>
     <g class="o5">
-      <text class="out" x="56" y="306" textLength="495" lengthAdjust="spacingAndGlyphs"><tspan class="ok">ok</tspan>    2 PRs merged · webhook panic fix · OptimizationJob key dedup</text>
+      <text class="out" x="56" y="306" textLength="555" lengthAdjust="spacingAndGlyphs"><tspan class="ok">merged</tspan> #4453 (OptimizationJob env validation) · active: #4644, #4737</text>
     </g>
 
-    <!-- Command 6: Kubernetes Pods -->
+    <!-- Command 6: Kubeflow MCP Server -->
     <text class="pr p7" x="34" y="340">$</text>
-    <g clip-path="url(#c6)"><text class="cmd" x="56" y="340" textLength="294" lengthAdjust="spacingAndGlyphs">kubectl get pods -n kubeflow-system</text></g>
+    <g clip-path="url(#c6)"><text class="cmd" x="56" y="340" textLength="311" lengthAdjust="spacingAndGlyphs">gh pr list --repo kubeflow/mcp-server</text></g>
     <g class="o6">
-      <text class="out" x="56" y="362" textLength="518" lengthAdjust="spacingAndGlyphs"><tspan class="acc">ready</tspan> trainer-controller-manager  1/1 Running  0 restarts  99.9% uptime</text>
+      <text class="out" x="56" y="362" textLength="565" lengthAdjust="spacingAndGlyphs"><tspan class="ok">merged</tspan> #642 (Windows pytest fix) · active: #641 (resilience tests), #749</text>
     </g>
 
     <!-- Prompt 8 and Caret for Scene 2 -->
@@ -315,8 +316,8 @@
     <g class="boot">
       <circle class="live" cx="4" cy="-4" r="4" fill="#3fb950"/>
       <g>
-        <text class="tiny stat1" x="20" y="0">football ⚽ · marathoner 🏃 · go · python · c++ · pytorch · linux</text>
-        <text class="tiny stat2" x="20" y="0">kubeflow (cncf) · pipelines · trainer · kubernetes · docker · go</text>
+        <text class="tiny stat1" x="20" y="0">go · python · c++ · typescript · pytorch · kubernetes · docker · linux</text>
+        <text class="tiny stat2" x="20" y="0">kubeflow (cncf) · pipelines · trainer · mcp-server · openeverest</text>
       </g>
       <text class="tiny" x="836" y="0" text-anchor="end">github.com/meetcodz</text>
     </g>
