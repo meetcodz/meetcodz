@@ -288,7 +288,7 @@
     <text class="pr p5" x="34" y="208">$</text>
     <g clip-path="url(#c4)"><text class="cmd" x="56" y="208" textLength="302" lengthAdjust="spacingAndGlyphs">gh pr list --repo kubeflow/pipelines</text></g>
     <g class="o4">
-      <text class="out" x="56" y="230" textLength="585" lengthAdjust="spacingAndGlyphs"><tspan class="ok">merged</tspan> 8 PRs · authz query perf · context propagation · SQL &amp; log fixes</text>
+      <text class="out" x="56" y="230" textLength="585" lengthAdjust="spacingAndGlyphs"><tspan class="ok">merged</tspan> 11 PRs · authz query perf · context propagation · SQL &amp; log fixes</text>
       <text class="out" x="56" y="250" textLength="580" lengthAdjust="spacingAndGlyphs"><tspan class="acc">review</tspan> #16361 (approved) · #16527 · #16529 · reconciliation, authz &amp; UI</text>
     </g>
 
