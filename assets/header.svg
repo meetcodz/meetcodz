@@ -118,12 +118,12 @@
       0%         { transform: translate(0, 0);         animation-timing-function: steps(1, end) }
       1.67%      { transform: translate(0, 0);         animation-timing-function: steps(25, end) }
       7.5%       { transform: translate(210px, 0);     animation-timing-function: steps(1, end) }
-      14.17%     { transform: translate(0, 76px);      animation-timing-function: steps(26, end) }
-      20.83%     { transform: translate(218px, 76px);  animation-timing-function: steps(1, end) }
-      27.5%      { transform: translate(0, 132px);     animation-timing-function: steps(27, end) }
-      34.17%     { transform: translate(226px, 132px); animation-timing-function: steps(1, end) }
-      40.83%     { transform: translate(0, 188px);     animation-timing-function: steps(1, end) }
-      48.5%      { transform: translate(0, 188px); }
+      14.17%     { transform: translate(0, 90px);      animation-timing-function: steps(26, end) }
+      20.83%     { transform: translate(218px, 90px);  animation-timing-function: steps(1, end) }
+      27.5%      { transform: translate(0, 144px);     animation-timing-function: steps(27, end) }
+      34.17%     { transform: translate(226px, 144px); animation-timing-function: steps(1, end) }
+      40.83%     { transform: translate(0, 198px);     animation-timing-function: steps(1, end) }
+      48.5%      { transform: translate(0, 198px); }
       49.5%, 100%{ transform: translate(0, 0); }
     }
 
@@ -193,7 +193,7 @@
       .sc1, .tag1, .sub1, .stat1 { opacity: 1; visibility: visible }
       .k1 { width: 210px } .k2 { width: 218px } .k3 { width: 226px }
       .p1, .p2, .p3, .p4, .o1, .o2, .o3, .cw1 { opacity: 1 }
-      .cm1 { transform: translate(0, 188px) }
+      .cm1 { transform: translate(0, 198px) }
     }
   ]]></style>
 
@@ -245,34 +245,35 @@
   <g class="sc1">
     <defs>
       <clipPath id="c1"><rect class="k1" x="56" y="194" height="20" width="0"/></clipPath>
-      <clipPath id="c2"><rect class="k2" x="56" y="270" height="20" width="0"/></clipPath>
-      <clipPath id="c3"><rect class="k3" x="56" y="326" height="20" width="0"/></clipPath>
+      <clipPath id="c2"><rect class="k2" x="56" y="284" height="20" width="0"/></clipPath>
+      <clipPath id="c3"><rect class="k3" x="56" y="338" height="20" width="0"/></clipPath>
     </defs>
 
     <!-- Command 1: Bio and Academic Info -->
     <text class="pr p1" x="34" y="208">$</text>
     <g clip-path="url(#c1)"><text class="cmd" x="56" y="208" textLength="210" lengthAdjust="spacingAndGlyphs">fastfetch --user meetcodz</text></g>
     <g class="o1">
-      <text class="out" x="56" y="230" textLength="535" lengthAdjust="spacingAndGlyphs"><tspan class="acc">host</tspan>  ABV-IIITM Gwalior · B.Tech Mathematics &amp; Computing (9.46 CGPA)</text>
-      <text class="out" x="56" y="250" textLength="530" lengthAdjust="spacingAndGlyphs"><tspan class="ok">rank</tspan>  Specialist @ Codeforces (1400 rating) · 500+ DSA problems solved</text>
+      <text class="out" x="56" y="228" textLength="545" lengthAdjust="spacingAndGlyphs"><tspan class="acc">host</tspan>   ABV-IIITM Gwalior · B.Tech Mathematics &amp; Computing (9.46 CGPA)</text>
+      <text class="out" x="56" y="246" textLength="540" lengthAdjust="spacingAndGlyphs"><tspan class="ok">rank</tspan>   Specialist @ Codeforces (1400 rating) · 500+ DSA problems solved</text>
+      <text class="out" x="56" y="264" textLength="210" lengthAdjust="spacingAndGlyphs"><tspan class="tag">hobby</tspan>  football · running</text>
     </g>
 
     <!-- Command 2: Flagship Project - Maestro -->
-    <text class="pr p2" x="34" y="284">$</text>
-    <g clip-path="url(#c2)"><text class="cmd" x="56" y="284" textLength="218" lengthAdjust="spacingAndGlyphs">go run ./maestro --local-llm</text></g>
+    <text class="pr p2" x="34" y="298">$</text>
+    <g clip-path="url(#c2)"><text class="cmd" x="56" y="298" textLength="218" lengthAdjust="spacingAndGlyphs">go run ./maestro --local-llm</text></g>
     <g class="o2">
-      <text class="out" x="56" y="306" textLength="580" lengthAdjust="spacingAndGlyphs"><tspan class="acc">ready</tspan> Maestro · Go orchestration + Chrome MV3 local-first AI browser agent</text>
+      <text class="out" x="56" y="318" textLength="585" lengthAdjust="spacingAndGlyphs"><tspan class="acc">ready</tspan>  Maestro · Go orchestration + Chrome MV3 local-first AI browser agent</text>
     </g>
 
     <!-- Command 3: Contest Winner - DEVKRITI -->
-    <text class="pr p3" x="34" y="340">$</text>
-    <g clip-path="url(#c3)"><text class="cmd" x="56" y="340" textLength="226" lengthAdjust="spacingAndGlyphs">./devkriti-eval --model nlp</text></g>
+    <text class="pr p3" x="34" y="352">$</text>
+    <g clip-path="url(#c3)"><text class="cmd" x="56" y="352" textLength="226" lengthAdjust="spacingAndGlyphs">./devkriti-eval --model nlp</text></g>
     <g class="o3">
-      <text class="out" x="56" y="362" textLength="540" lengthAdjust="spacingAndGlyphs"><tspan class="ok">win</tspan>   1st Place DEVKRITI '26 · NLP fake news detection &amp; inference pipeline</text>
+      <text class="out" x="56" y="372" textLength="545" lengthAdjust="spacingAndGlyphs"><tspan class="ok">win</tspan>    1st Place DEVKRITI '26 · NLP fake news detection &amp; inference pipeline</text>
     </g>
 
     <!-- Prompt 4 and Caret for Scene 1 -->
-    <text class="pr p4" x="34" y="396">$</text>
+    <text class="pr p4" x="34" y="406">$</text>
     <g class="cw1"><g class="cm1"><rect class="caret blink" x="56" y="194" width="9" height="16" rx="1"/></g></g>
   </g>
 
